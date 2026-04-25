@@ -1,0 +1,5 @@
+.dx_web_secret
+dx_web.sqlite3
+__pycache__/
+*.py[cod]
+.env
